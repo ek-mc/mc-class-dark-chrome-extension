@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.48] - 2026-12-16
+
+### Added
+- Dependency-free content-script behavioral tests for local placeholders, dynamic images, session-scoped list switching and packaged manifest references.
+- CI syntax and behavioral checks instead of the non-Node no-op; runtime extension files and store version are unchanged.
+
 ## [0.1.47] - 2026-05-12
 
 ### Changed
